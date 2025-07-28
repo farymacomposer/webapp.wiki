@@ -27,7 +27,7 @@
 # CodeMaid
 
 Для реорганизации кода, необходимо использовать расширение [CodeMaid](https://www.codemaid.net/)  
-Для применения конфигурации, необходимо запустить **Visual Studio** без проекта и импортировать настройки [CodeMaid.config](/.attachments/csharp/CodeMaid.config)
+Для применения конфигурации, необходимо запустить **Visual Studio** без проекта и импортировать настройки [CodeMaid.config](https://github.com/farymacomposer/webapp/wiki/CodeMaid.config)
 
 <img width="588" height="137" alt="image" src="https://github.com/user-attachments/assets/aba2f8ba-2a26-4f28-bc30-45abeba7c34a" />  
 <img width="761" height="473" alt="image" src="https://github.com/user-attachments/assets/18bf4e6f-8bda-4ed7-94a7-f43b689fce2e" />
