@@ -37,4 +37,4 @@
 - Слияние с веткой `dev` возможно только после прохождения ревью
 - После слияния ветка `hotfix` удаляется
 
-<img src="https://github.com/user-attachments/assets/8d7a4dd7-7ac9-4271-b708-fdb26793af22" />
+<img src="https://github.com/user-attachments/assets/381ff5bb-e8fd-40b0-9c91-404c9c6367ee" />
